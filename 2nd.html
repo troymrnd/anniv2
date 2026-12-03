@@ -1,0 +1,296 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quick Question 💗</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    font-family: "Trebuchet MS", sans-serif;
+
+    background:
+        radial-gradient(ellipse at 50% 100%, #ffe7bd 0%, transparent 40%),
+        linear-gradient(115deg, #ffe0ed, #fff0f7, #efd4fa);
+}
+
+.card {
+    width: 365px;
+    height: 450px;
+    background: white;
+    border: 4px solid #ffb4d0;
+    outline: 5px solid white;
+    border-radius: 34px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 34px 20px;
+    box-shadow: 0 15px 40px rgba(255, 120, 180, 0.08);
+}
+
+.top-dots {
+    position: absolute;
+    top: -15px;
+    display: flex;
+    gap: 9px;
+}
+
+.top-dots span {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: #ffb4d0;
+}
+
+.top-dots span:nth-child(2) {
+    background: #ff5d9b;
+}
+
+.small-title {
+    color: #ff65a6;
+    font-size: 17px;
+    font-weight: 900;
+    margin-bottom: 12px;
+}
+
+.bunny {
+    width: 170px;
+    height: 180px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.bunny svg {
+    width: 170px;
+    height: 170px;
+}
+
+.question-mark {
+    position: absolute;
+    top: 23px;
+    right: 5px;
+    font-size: 28px;
+    color: orange;
+    transform: rotate(15deg);
+}
+
+.question {
+    color: #ed4191;
+    font-size: 29px;
+    font-weight: bold;
+    margin-top: 5px;
+    margin-bottom: 16px;
+    text-align: center;
+}
+
+.buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 9px;
+}
+
+.btn {
+    width: 153px;
+    height: 58px;
+    border-radius: 35px;
+    border: 3px solid white;
+    color: white;
+    font-size: 19px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.btn:hover {
+    transform: scale(1.07);
+}
+
+.btn:active {
+    transform: scale(0.96);
+}
+
+.yes {
+    background: #ff619b;
+    box-shadow: 0 6px 0 #d94d83,
+                0 10px 18px rgba(255, 80, 150, 0.2);
+}
+
+.always {
+    background: #bd99f8;
+    box-shadow: 0 6px 0 #9274dc,
+                0 10px 18px rgba(150, 110, 230, 0.2);
+}
+
+.bottom-dots {
+    position: fixed;
+    bottom: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(255,255,255,0.8);
+    padding: 7px 13px;
+    border-radius: 30px;
+    display: flex;
+    gap: 8px;
+}
+
+.bottom-dots span {
+    width: 10px;
+    height: 10px;
+    background: #ffb6d2;
+    border-radius: 50%;
+}
+
+.bottom-dots span.active {
+    background: #ff5595;
+    transform: scale(1.2);
+}
+
+@media (max-width: 450px) {
+    .card {
+        transform: scale(0.9);
+        max-width: 90vw;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <div class="top-dots">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <div class="small-title">quick question ~</div>
+
+    <div class="bunny">
+        <span class="question-mark">❓</span>
+
+        <svg viewBox="0 0 180 180"
+             xmlns="http://www.w3.org/2000/svg">
+
+            <ellipse cx="78" cy="35" rx="12" ry="20"
+                     fill="white" stroke="#292929" stroke-width="1.7"
+                     transform="rotate(-10 78 35)"/>
+
+            <ellipse cx="105" cy="40" rx="12" ry="18"
+                     fill="white" stroke="#292929" stroke-width="1.7"
+                     transform="rotate(28 105 40)"/>
+
+            <ellipse cx="88" cy="95" rx="59" ry="43"
+                     fill="white" stroke="#292929" stroke-width="1.7"/>
+
+            <circle cx="68" cy="90" r="6.5" fill="black"/>
+            <circle cx="105" cy="96" r="6.5" fill="black"/>
+
+            <circle cx="70" cy="88" r="2" fill="white"/>
+            <circle cx="107" cy="94" r="2" fill="white"/>
+
+            <ellipse cx="61" cy="107" rx="7" ry="5"
+                     fill="#ffdce5"/>
+            <ellipse cx="109" cy="113" rx="7" ry="5"
+                     fill="#ffdce5"/>
+
+            <ellipse cx="87" cy="101" rx="3" ry="2.5"
+                     fill="#ff8caa"/>
+
+            <path d="M87 103 Q82 111 78 104 M87 103 Q92 111 96 104"
+                  fill="none" stroke="#292929"
+                  stroke-width="1.8" stroke-linecap="round"/>
+
+            <ellipse cx="73" cy="132" rx="9" ry="14"
+                     fill="white" stroke="#292929"
+                     stroke-width="1.5"
+                     transform="rotate(-20 73 132)"/>
+
+            <ellipse cx="99" cy="136" rx="8" ry="12"
+                     fill="white" stroke="#292929"
+                     stroke-width="1.5"
+                     transform="rotate(15 99 136)"/>
+
+            <path d="M8 142 L160 142
+                     Q155 170 132 170
+                     L37 170 Q14 169 8 142Z"
+                  fill="#fff000"/>
+
+            <path d="M8 142 L160 142"
+                  stroke="#ffb900" stroke-width="2"/>
+
+        </svg>
+    </div>
+
+    <h1 class="question" id="question">
+        are you mine?
+    </h1>
+
+    <div class="buttons">
+        <button class="btn yes" onclick="sayYes()">
+            yesss 💖
+        </button>
+
+        <button class="btn always" onclick="sayAlways()">
+            always 💜
+        </button>
+    </div>
+
+</div>
+
+<div class="bottom-dots">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span class="active"></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+<script>
+const anniversaryWebsite = "https://troymrnd.github.io/anniv1/";
+
+function sayYes() {
+    document.getElementById("question").innerHTML =
+        "you're my favorite! 💗";
+
+    document.querySelector(".small-title").innerHTML =
+        "aww, really? ~";
+
+    setTimeout(() => {
+        window.location.href = anniversaryWebsite;
+    }, 1000);
+}
+
+function sayAlways() {
+    document.getElementById("question").innerHTML =
+        "forever and ever! 💜";
+
+    document.querySelector(".small-title").innerHTML =
+        "my heart is yours ~";
+
+    setTimeout(() => {
+        window.location.href = anniversaryWebsite;
+    }, 1000);
+}
+</script>
+
+</body>
+</html>
